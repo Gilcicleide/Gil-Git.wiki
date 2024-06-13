@@ -46,10 +46,22 @@ CRM:
 PagFor:
 * Front-and de conta corrente, cliente PJ
 * Front-and de conta corrente, cliente PF
-* Core 
+* Core
+
 ✓URA
 * Centrais de Atendimentos
 * URA: Rota do atendimento eletrônico, mensagens automáticas e atendimento humano.
+
+✓Contabilidade:
+* Banco de dados
+* Lançamentos de cartões de crédito
+* Conciliação bancária
+* ACCESS
+* Excel 
+
+
+
+
 
 
 
