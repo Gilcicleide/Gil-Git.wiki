@@ -1,4 +1,4 @@
-✓Welcome to the Gil-Git wiki!
+# Welcome to the Gil-Git wiki!
 
 Exemplo de WBS:
 Exemplo de Cronograma:
