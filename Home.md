@@ -66,3 +66,15 @@
 * ACCESS
 * Excel 
 
+✓Crédito Imobiliário
+*AFC
+*Análise de score
+*Análise de documentações
+*Análise de risco
+*Cadastro de Seguro
+*Vistoria
+*Liberação se crédito
+*Assinatura
+*Consultas status
+*Tela de acompanhamento pós venda
+
