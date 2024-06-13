@@ -50,8 +50,11 @@
 ✓Contas PF e PJ
 * Front-and de conta corrente, cliente PJ
 * Front-and de conta corrente, cliente PF
+* Validação dos tipos de pagamentos
 * Core
 * Banco de Dados
+* Validação de documentação
+* 
 
 ✓URA
 * Centrais de Atendimentos
