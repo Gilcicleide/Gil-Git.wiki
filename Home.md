@@ -1,9 +1,9 @@
 # Welcome to the Gil-Git wiki!
 
-Exemplo de WBS:
-Exemplo de Cronograma:
-Exemplo de Diagrama:
-Exemplo de Fluxograma:
+* Exemplo de WBS:
+* Exemplo de Cronograma:
+* Exemplo de Diagrama:
+* Exemplo de Fluxograma:
 
 Templates e Check list:
 
