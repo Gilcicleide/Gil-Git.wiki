@@ -75,6 +75,8 @@
 * Tela de Vistoria
 * Tela de Liberação se crédito
 * Tela de Assinaturas do contrato
+* Validação da documentação
 * Tela de Consultas status
 * Tela de acompanhamento pós venda
+
 
