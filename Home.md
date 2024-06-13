@@ -28,22 +28,24 @@ Mapeamento do regressivos:
 * Power BI:
 * Excel:
 
-✓Principais Sistemas testado:
-* Pampa: Eixo de cartões
-Sistema 1:
-Sistema 2:
-Caixas:
-ATM: Caixas Eletrônicos
-* Financeira de veículos
-AFC: Front-and (Tela de cadastro de Financiamento)
-ADP: BackEnd (Tela de cadastro de Financiamento e de consulta)
-EPC: Efetivação de Proposta 
-LFC: Liberação de Pagamento
-HTML: Testes de integração
-Testes de API: SoapUI
-* Portal Certo: Portal de vendas das agências bancárias.
-CRM:
-PagFor:
+Principais Sistemas testado:
+✓Pampa: Eixo de cartões
+* Sistema 1:
+* Sistema 2:
+* Caixas:
+* ATM: Caixas Eletrônicos
+
+✓Financeira de veículos
+* AFC: Front-and (Tela de cadastro de Financiamento)
+* ADP: BackEnd (Tela de cadastro de * Financiamento e de consulta)
+* EPC: Efetivação de Proposta 
+* LFC: Liberação de Pagamento
+* HTML: Testes de integração
+* Testes de API: SoapUI
+
+✓Portal Certo: Portal de vendas das agências bancárias.
+* CRM:
+* PagFor:
 * Front-and de conta corrente, cliente PJ
 * Front-and de conta corrente, cliente PF
 * Core
@@ -58,23 +60,4 @@ PagFor:
 * Conciliação bancária
 * ACCESS
 * Excel 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
