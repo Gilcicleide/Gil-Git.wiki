@@ -46,13 +46,18 @@ Mapeamento do regressivos:
 ✓Portal Certo: Portal de vendas das agências bancárias.
 * CRM:
 * PagFor:
+
+✓Contas PF e PJ
 * Front-and de conta corrente, cliente PJ
 * Front-and de conta corrente, cliente PF
 * Core
+* Banco de Dados
 
 ✓URA
 * Centrais de Atendimentos
-* URA: Rota do atendimento eletrônico, mensagens automáticas e atendimento humano.
+* URA: Rota do atendimento eletrônico
+* AI: Mensagens do atendimento eletrônico
+* Sonar
 
 ✓Contabilidade:
 * Banco de dados
