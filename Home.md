@@ -5,16 +5,16 @@
 * Exemplo de Diagrama:
 * Exemplo de Fluxograma:
 
-Templates e Check list:
+* Templates e Check list:
 
-Exemplo de documento funcional:
-Exemplo de mapeamento de cenários:
-Exemplo de Mapa Mental:
-Exemplo de roteiro de testes (cascata):
-Exemplo de US_User_Story:
-Exemplo de BDD:
-Exemplo de abertura de Bug:
-Mapeamento do regressivos:
+* Exemplo de documento funcional:
+* Exemplo de mapeamento de cenários:
+* Exemplo de Mapa Mental:
+* Exemplo de roteiro de testes (cascata):
+* Exemplo de US_User_Story:
+* Exemplo de BDD:
+* Exemplo de abertura de Bug:
+* Mapeamento do regressivos:
 
 ✓Ferramentas que já usei para gerenciamento de tarefas, escrita de cenários e roteiros de testes, controle das releases, controles de execuções e de Bugs.
 * TQS:
