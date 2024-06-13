@@ -67,14 +67,14 @@
 * Excel 
 
 ✓Crédito Imobiliário
-*AFC
-*Análise de score
-*Análise de documentações
-*Análise de risco
-*Cadastro de Seguro
-*Vistoria
-*Liberação se crédito
-*Assinatura
-*Consultas status
-*Tela de acompanhamento pós venda
+* Tela de Cadastro de financiamento
+* Tela de Análise de score
+* Tela de Análise de documentações
+* Tela de Análise de risco
+* Tela de Cadastro de Seguro
+* Tela de Vistoria
+* Tela de Liberação se crédito
+* Tela de Assinaturas do contrato
+* Tela de Consultas status
+* Tela de acompanhamento pós venda
 
