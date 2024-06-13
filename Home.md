@@ -28,20 +28,19 @@
 * Power BI:
 * Excel:
 
-# Principais Sistemas testado:
+# Principais Sistemas testado no Santander
 ✓Pampa: Eixo de cartões
 * Sistema 1:
 * Sistema 2:
 * Caixas:
 * ATM: Caixas Eletrônicos
 
-✓Financeira de veículos
+✓Financeira de veículos (Testes na Metodologia Cascata)
 * AFC: Front-and (Tela de cadastro de Financiamento)
 * ADP: BackEnd (Tela de cadastro de * Financiamento e de consulta)
 * EPC: Efetivação de Proposta 
 * LFC: Liberação de Pagamento
 * HTML: Testes de integração
-* Testes de API: SoapUI
 
 ✓Portal Certo: Portal de vendas das agências bancárias.
 * CRM:
@@ -54,7 +53,6 @@
 * Core
 * Banco de Dados
 * Validação de documentação
-* 
 
 ✓URA
 * Centrais de Atendimentos
@@ -62,7 +60,7 @@
 * AI: Mensagens do atendimento eletrônico
 * Sonar
 
-✓Contabilidade:
+✓Contabilidade
 * Banco de dados
 * Lançamentos de cartões de crédito
 * Conciliação bancária
@@ -81,5 +79,14 @@
 * Validação da documentação
 * Tela de Consultas status
 * Tela de acompanhamento pós venda
+
+✓Financeira de veículos (Testes na Metodologia Ágil)
+* AFC: Front-and (Tela de cadastro de Financiamento)
+* ADP: BackEnd (Tela de cadastro de financiamento e de consulta)
+* EPC: Efetivação de Proposta 
+* LFC: Liberação de Pagamento
+* SoapUI: Testes de API e Gerar novas massas
+* Validação todas integrações de simulações, financiamentos para as empresas que financiam com Santander, ex: RCI, Nissan, Fiat, entre outras.
+* Validação dos carnês gerados e dos boletos avulsos
 
 
